@@ -1,0 +1,58 @@
+# ErrorProbe + Verified Episodic Memory (VEM) — Correct-Error local GPU config
+# 2,226 trajectories across 7 subsets
+
+models:  [qwen3.5-9b, deepseek-8b]
+subsets: [arc, gaia, hotpot, math500, mmlu_pro, musique, wikimqa]
+
+data_dir:     data/correct-error
+outputs_root: outputs/correct-error
+gt: without
+memory: stream
+
+paper:
+  max_hypotheses: 1
+  chunk_chars: 12000
+  condensed_chars: 10000
+  include_mast_examples: false
+  sequential_edges: fallback
+
+vem:
+  tau: 0.70
+  tau_ret: 0.75
+  top_k: 5
+  alpha: 0.60
+
+dtype:          bfloat16
+seed:           0
+temperature:    0.7
+top_p:          1.0
+gen_max_tokens: 2048
+enable_thinking: false
+max_model_len:          32768
+truncate_prompt_tokens: null
+gpu_memory_utilization: 0.90
+tensor_parallel_size:   1
+
+start_idx: 0
+end_idx:   null
+
+model_specs:
+  qwen3.5-9b:
+    backend: hf
+    model_path: Qwen/Qwen3.5-9B
+    gen_max_tokens: 512
+    temperature: 1.0
+    top_p: 0.95
+    max_model_len: 16384
+    truncate_prompt_tokens: 15872
+    paper:
+      max_hypotheses: 1
+      condensed_chars: 10000
+  deepseek-8b:
+    backend: hf
+    model_path: deepseek-ai/DeepSeek-R1-Distill-Llama-8B
+    tokenizer: assets/tokenizers/deepseek-8b
+    gen_max_tokens: 8192
+    paper:
+      max_hypotheses: 3
+      condensed_chars: 20000

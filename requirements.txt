@@ -1,0 +1,8 @@
+openai>=1.50.0
+pyyaml>=6.0
+numpy>=1.24.0
+# Optional for local open-weight models (Qwen3.5-9B, DeepSeek-8B):
+# torch>=2.4.0
+# transformers>=4.50.0
+# accelerate>=0.34.0
+# vllm>=0.6.0  # optional if using --backend vllm instead of --backend hf
