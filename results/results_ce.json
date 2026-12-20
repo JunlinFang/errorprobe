@@ -1,0 +1,149 @@
+[
+  {
+    "subset": "arc",
+    "model": "gpt-4o",
+    "method": "errorprobe_vem",
+    "n_corpus": 304,
+    "n_done": 304,
+    "n_null": 0,
+    "n_retrieved": 299,
+    "n_committed": 284,
+    "seeds": [
+      17,
+      18,
+      19
+    ],
+    "step_test_mean": 84.86842105263158,
+    "step_test_std": 1.4212150654403166,
+    "agent_test_mean": 89.47368421052632,
+    "agent_test_std": 1.6115064097257745,
+    "step_full": 84.21052631578948,
+    "agent_full": 89.14473684210526
+  },
+  {
+    "subset": "gaia",
+    "model": "gpt-4o",
+    "method": "errorprobe_vem",
+    "n_corpus": 50,
+    "n_done": 50,
+    "n_null": 0,
+    "n_retrieved": 48,
+    "n_committed": 36,
+    "seeds": [
+      17,
+      18,
+      19
+    ],
+    "step_test_mean": 65.33333333333333,
+    "step_test_std": 4.988876515698588,
+    "agent_test_mean": 81.33333333333333,
+    "agent_test_std": 1.8856180831641267,
+    "step_full": 58.0,
+    "agent_full": 74.0
+  },
+  {
+    "subset": "hotpot",
+    "model": "gpt-4o",
+    "method": "errorprobe_vem",
+    "n_corpus": 578,
+    "n_done": 578,
+    "n_null": 0,
+    "n_retrieved": 574,
+    "n_committed": 483,
+    "seeds": [
+      17,
+      18,
+      19
+    ],
+    "step_test_mean": 52.595155709342556,
+    "step_test_std": 1.0186575393688397,
+    "agent_test_mean": 74.16378316032295,
+    "agent_test_std": 1.069621510437798,
+    "step_full": 53.11418685121107,
+    "agent_full": 74.22145328719724
+  },
+  {
+    "subset": "math500",
+    "model": "gpt-4o",
+    "method": "errorprobe_vem",
+    "n_corpus": 157,
+    "n_done": 157,
+    "n_null": 2,
+    "n_retrieved": 151,
+    "n_committed": 100,
+    "seeds": [
+      17,
+      18,
+      19
+    ],
+    "step_test_mean": 61.60337552742616,
+    "step_test_std": 3.3223661915661657,
+    "agent_test_mean": 59.07172995780591,
+    "agent_test_std": 2.983572916398937,
+    "step_full": 57.32484076433121,
+    "agent_full": 56.05095541401274
+  },
+  {
+    "subset": "mmlu_pro",
+    "model": "gpt-4o",
+    "method": "errorprobe_vem",
+    "n_corpus": 92,
+    "n_done": 92,
+    "n_null": 0,
+    "n_retrieved": 87,
+    "n_committed": 76,
+    "seeds": [
+      17,
+      18,
+      19
+    ],
+    "step_test_mean": 72.46376811594203,
+    "step_test_std": 3.694941676516507,
+    "agent_test_mean": 82.6086956521739,
+    "agent_test_std": 1.7749925672341846,
+    "step_full": 70.65217391304348,
+    "agent_full": 82.6086956521739
+  },
+  {
+    "subset": "musique",
+    "model": "gpt-4o",
+    "method": "errorprobe_vem",
+    "n_corpus": 312,
+    "n_done": 312,
+    "n_null": 0,
+    "n_retrieved": 303,
+    "n_committed": 258,
+    "seeds": [
+      17,
+      18,
+      19
+    ],
+    "step_test_mean": 36.96581196581196,
+    "step_test_std": 1.6824803149597887,
+    "agent_test_mean": 73.71794871794872,
+    "agent_test_std": 1.0467904883688817,
+    "step_full": 41.02564102564103,
+    "agent_full": 74.03846153846153
+  },
+  {
+    "subset": "wikimqa",
+    "model": "gpt-4o",
+    "method": "errorprobe_vem",
+    "n_corpus": 733,
+    "n_done": 733,
+    "n_null": 0,
+    "n_retrieved": 721,
+    "n_committed": 573,
+    "seeds": [
+      17,
+      18,
+      19
+    ],
+    "step_test_mean": 49.863760217983646,
+    "step_test_std": 0.3853442949245495,
+    "agent_test_mean": 69.57311534968211,
+    "agent_test_std": 1.3593668980105102,
+    "step_full": 49.931787175989086,
+    "agent_full": 70.12278308321964
+  }
+]
