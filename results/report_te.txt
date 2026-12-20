@@ -1,0 +1,6 @@
+subset               model          method             done      step@1(T1-3s)   agent@1(T1-3s)  step@1(full) ret/com
+-----------------------------------------------------------------------------------------------------------------------
+captain              gpt-4o         errorprobe_vem      85/85     25.58 +/- 1.90  57.36 +/- 2.90      27.06%   76/60
+captain              gpt-5          errorprobe_vem      85/85     26.36 +/- 1.10  62.79 +/- 1.90      31.76%   83/75
+magentic             gpt-4o         errorprobe_vem      91/91     28.99 +/- 4.10  67.39 +/- 1.77      26.37%   86/69
+magentic             gpt-5          errorprobe_vem      91/91     23.91 +/- 1.77  70.29 +/- 5.42      21.98%   88/71

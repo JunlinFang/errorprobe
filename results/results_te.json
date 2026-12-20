@@ -1,0 +1,86 @@
+[
+  {
+    "subset": "captain",
+    "model": "gpt-4o",
+    "method": "errorprobe_vem",
+    "n_corpus": 85,
+    "n_done": 85,
+    "n_null": 0,
+    "n_retrieved": 76,
+    "n_committed": 60,
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "step_test_mean": 25.58139534883721,
+    "step_test_std": 1.8988292579714563,
+    "agent_test_mean": 57.36434108527132,
+    "agent_test_std": 2.900509602150341,
+    "step_full": 27.058823529411764,
+    "agent_full": 58.8235294117647
+  },
+  {
+    "subset": "captain",
+    "model": "gpt-5",
+    "method": "errorprobe_vem",
+    "n_corpus": 85,
+    "n_done": 85,
+    "n_null": 0,
+    "n_retrieved": 83,
+    "n_committed": 75,
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "step_test_mean": 26.356589147286822,
+    "step_test_std": 1.0962895832349577,
+    "agent_test_mean": 62.7906976744186,
+    "agent_test_std": 1.8988292579714563,
+    "step_full": 31.764705882352942,
+    "agent_full": 68.23529411764706
+  },
+  {
+    "subset": "magentic",
+    "model": "gpt-4o",
+    "method": "errorprobe_vem",
+    "n_corpus": 91,
+    "n_done": 91,
+    "n_null": 0,
+    "n_retrieved": 86,
+    "n_committed": 69,
+    "seeds": [
+      15,
+      16,
+      17
+    ],
+    "step_test_mean": 28.98550724637681,
+    "step_test_std": 4.099169746008971,
+    "agent_test_mean": 67.39130434782608,
+    "agent_test_std": 1.7749925672341846,
+    "step_full": 26.373626373626372,
+    "agent_full": 62.637362637362635
+  },
+  {
+    "subset": "magentic",
+    "model": "gpt-5",
+    "method": "errorprobe_vem",
+    "n_corpus": 91,
+    "n_done": 91,
+    "n_null": 0,
+    "n_retrieved": 88,
+    "n_committed": 71,
+    "seeds": [
+      15,
+      16,
+      17
+    ],
+    "step_test_mean": 23.91304347826087,
+    "step_test_std": 1.7749925672341862,
+    "agent_test_mean": 70.28985507246377,
+    "agent_test_std": 5.422691864889769,
+    "step_full": 21.978021978021978,
+    "agent_full": 71.42857142857143
+  }
+]

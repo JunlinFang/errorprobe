@@ -1,0 +1,86 @@
+[
+  {
+    "subset": "algorithm-generated",
+    "model": "gpt-4o",
+    "method": "errorprobe_vem",
+    "n_corpus": 126,
+    "n_done": 126,
+    "n_null": 0,
+    "n_retrieved": 120,
+    "n_committed": 93,
+    "seeds": [
+      3,
+      4,
+      5
+    ],
+    "step_test_mean": 35.978835978835974,
+    "step_test_std": 0.7482611441127494,
+    "agent_test_mean": 46.56084656084656,
+    "agent_test_std": 2.9930445764509943,
+    "step_full": 32.53968253968254,
+    "agent_full": 43.65079365079365
+  },
+  {
+    "subset": "algorithm-generated",
+    "model": "gpt-5",
+    "method": "errorprobe_vem",
+    "n_corpus": 126,
+    "n_done": 126,
+    "n_null": 0,
+    "n_retrieved": 123,
+    "n_committed": 110,
+    "seeds": [
+      3,
+      4,
+      5
+    ],
+    "step_test_mean": 43.91534391534392,
+    "step_test_std": 4.5514948502871055,
+    "agent_test_mean": 61.37566137566137,
+    "agent_test_std": 6.650690523797109,
+    "step_full": 45.23809523809524,
+    "agent_full": 61.904761904761905
+  },
+  {
+    "subset": "hand-crafted",
+    "model": "gpt-4o",
+    "method": "errorprobe_vem",
+    "n_corpus": 58,
+    "n_done": 58,
+    "n_null": 0,
+    "n_retrieved": 55,
+    "n_committed": 49,
+    "seeds": [
+      13,
+      14,
+      15
+    ],
+    "step_test_mean": 22.988505747126435,
+    "step_test_std": 3.2510656606278037,
+    "agent_test_mean": 54.02298850574713,
+    "agent_test_std": 3.2510656606278037,
+    "step_full": 15.517241379310345,
+    "agent_full": 53.44827586206897
+  },
+  {
+    "subset": "hand-crafted",
+    "model": "gpt-5",
+    "method": "errorprobe_vem",
+    "n_corpus": 58,
+    "n_done": 58,
+    "n_null": 0,
+    "n_retrieved": 52,
+    "n_committed": 49,
+    "seeds": [
+      13,
+      14,
+      15
+    ],
+    "step_test_mean": 16.091954022988507,
+    "step_test_std": 4.300755616981542,
+    "agent_test_mean": 51.72413793103448,
+    "agent_test_std": 7.449127239549265,
+    "step_full": 12.068965517241379,
+    "agent_full": 48.275862068965516
+  }
+]

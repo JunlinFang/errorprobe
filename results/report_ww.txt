@@ -1,0 +1,6 @@
+subset               model          method             done      step@1(T1-3s)   agent@1(T1-3s)  step@1(full) ret/com
+-----------------------------------------------------------------------------------------------------------------------
+algorithm-generated  gpt-4o         errorprobe_vem     126/126    35.98 +/- 0.75  46.56 +/- 2.99      32.54%  120/93
+algorithm-generated  gpt-5          errorprobe_vem     126/126    43.92 +/- 4.55  61.38 +/- 6.65      45.24%  123/110
+hand-crafted         gpt-4o         errorprobe_vem      58/58     22.99 +/- 3.25  54.02 +/- 3.25      15.52%   55/49
+hand-crafted         gpt-5          errorprobe_vem      58/58     16.09 +/- 4.30  51.72 +/- 7.45      12.07%   52/49
